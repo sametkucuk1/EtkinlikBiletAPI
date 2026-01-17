@@ -1,0 +1,10 @@
+using System.ComponentModel;
+using EtkinlikBiletAPI.Core.Entities;
+
+namespace EtkinlikBiletAPI.Core.Interfaces
+{
+    public interface IEventService : IService<Event>
+    {
+        
+    }
+}

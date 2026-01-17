@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="EtkinlikBiletAPI.API/EtkinlikBiletAPI.API.csproj" />
+  <Project Path="EtkinlikBiletAPI.Core/EtkinlikBiletAPI.Core.csproj" />
+  <Project Path="EtkinlikBiletAPI.Data/EtkinlikBiletAPI.Data.csproj" />
+  <Project Path="EtkinlikBiletAPI.Service/EtkinlikBiletAPI.Service.csproj" />
+</Solution>
